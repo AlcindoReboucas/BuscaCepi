@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    font-family: "Saira"
+}
+
+
+header{
+    text-align: center;
+    font-size: 200%;
+    background-color: green;
+    color: aliceblue;
+    padding: 3%;
+    margin-bottom: 2%;
+}
+
+.Pesquisa{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+
+}
+
+.IMG{
+    
+    display: flex;
+    justify-content: center;
+}
+
+.InfoCepi{
+ display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+p{
+    text-align: center;
+    color:darkgreen
+
+
+}
+h2{
+    display: flex;
+    color: green;
+
+}
+
+.img{
+  max-width: 100%;
+  height: auto;
+  position: center;
+}
+
+.Rodapé{
+    text-align: center;
+  position: flexbox;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  color: rgb(255, 255, 255);
+  background: rgb(145, 136, 136);
+  text-align: center;
+  padding: 3%;
+ 
+  
+
+}
+
+
